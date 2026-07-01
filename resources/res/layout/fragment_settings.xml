@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.Vcamera2"
+    android:background="@android:color/transparent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/rootLinearLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@drawable/instruction_card_bg"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                android:elevation="2dp">
+                <TextView
+                    android:textSize="14dp"
+                    android:textStyle="bold"
+                    android:textColor="#ff1a1a1a"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="Virtual camera"
+                    android:letterSpacing="0.02"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Camera tab: choose video file or RTMP, use Select file and Replace camera to feed a virtual stream to the system."
+                    android:lineSpacingMultiplier="1.38"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• RTMP: for a stable picture, prefer a wired connection or reliable Wi‑Fi."
+                    android:lineSpacingMultiplier="1.38"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• After Replace camera, the substituted feed is used by apps that open the camera."
+                    android:lineSpacingMultiplier="1.38"/>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@drawable/instruction_card_bg"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:elevation="2dp">
+                <TextView
+                    android:textSize="14dp"
+                    android:textStyle="bold"
+                    android:textColor="#ff1a1a1a"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="Floating panel"
+                    android:letterSpacing="0.02"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Turn on Floating window on the Camera tab: a Verifus tile appears with a button grid."
+                    android:lineSpacingMultiplier="1.38"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• You need the Display over other apps (draw over other apps) permission."
+                    android:lineSpacingMultiplier="1.38"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• The ▶ button expands the grid; keys 1–3 and icons are quick actions; the X hides the panel."
+                    android:lineSpacingMultiplier="1.38"/>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@drawable/instruction_card_bg"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:elevation="2dp">
+                <TextView
+                    android:textSize="14dp"
+                    android:textStyle="bold"
+                    android:textColor="#ff1a1a1a"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="Preview, Home, and Info"
+                    android:letterSpacing="0.02"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• PREVIEW: shows the camera picture; the CLOSE button below the frame closes the preview."
+                    android:lineSpacingMultiplier="1.38"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• Home: license time remaining and notifications; update your key there if needed."
+                    android:lineSpacingMultiplier="1.38"/>
+                <TextView
+                    android:textSize="13dp"
+                    android:textColor="#cc000000"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="• Info: version and contacts. This Instructions tab is a short in-app guide."
+                    android:lineSpacingMultiplier="1.38"/>
+            </LinearLayout>
+            <LinearLayout
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="@drawable/rounded_bg"
+                    android:padding="12dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="12dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent">
+                    <TableLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:textSize="16dp"
+                            android:textColor="#b0ffffff"
+                            android:gravity="center"
+                            android:padding="8dp"
+                            android:text="Action settings (1s = 1000000 μs)"/>
+                        <TableRow>
+                            <TextView
+                                android:textColor="#ffffffff"
+                                android:gravity="center"
+                                android:padding="8dp"
+                                android:text="Blink"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangebgin1"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="0"
+                                android:hint="Start (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangeend1"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="1170000"
+                                android:hint="End (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                        </TableRow>
+                        <TableRow>
+                            <TextView
+                                android:textColor="#ffffffff"
+                                android:gravity="center"
+                                android:padding="8dp"
+                                android:text="Head up"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangebgin2"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="5000000"
+                                android:hint="Start (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangeend2"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="5900000"
+                                android:hint="End (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                        </TableRow>
+                        <TableRow>
+                            <TextView
+                                android:textColor="#ffffffff"
+                                android:gravity="center"
+                                android:padding="8dp"
+                                android:text="Open mouth"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangebgin3"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="2000000"
+                                android:hint="Start (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangeend3"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="3200000"
+                                android:hint="End (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                        </TableRow>
+                        <TableRow>
+                            <TextView
+                                android:textColor="#ffffffff"
+                                android:gravity="center"
+                                android:padding="8dp"
+                                android:text="Turn left"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangebgin4"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="3200000"
+                                android:hint="Start (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangeend4"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="4000000"
+                                android:hint="End (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                        </TableRow>
+                        <TableRow>
+                            <TextView
+                                android:textColor="#ffffffff"
+                                android:gravity="center"
+                                android:padding="8dp"
+                                android:text="Forward"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangebgin5"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="4000000"
+                                android:hint="Start (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangeend5"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="4000000"
+                                android:hint="End (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                        </TableRow>
+                        <TableRow>
+                            <TextView
+                                android:textColor="#ffffffff"
+                                android:gravity="center"
+                                android:padding="8dp"
+                                android:text="Turn right"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangebgin6"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="4000000"
+                                android:hint="Start (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangeend6"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="5000000"
+                                android:hint="End (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                        </TableRow>
+                        <TableRow>
+                            <TextView
+                                android:textColor="#ffffffff"
+                                android:gravity="center"
+                                android:padding="8dp"
+                                android:text="Nod"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangebgin8"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="5600000"
+                                android:hint="Start (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                            <EditText
+                                android:textColor="#ffffffff"
+                                android:id="@+id/actionRangeend8"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="6800000"
+                                android:hint="End (μs)"
+                                android:digits=" 0123456789"
+                                android:inputType="number"
+                                android:imeOptions="actionDone"/>
+                        </TableRow>
+                    </TableLayout>
+                    <Button
+                        android:id="@+id/savePlayTime"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Save"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:background="@drawable/rounded_bg"
+                    android:padding="12dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="12dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent">
+                    <TextView
+                        android:textSize="16dp"
+                        android:textColor="#b0ffffff"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Color settings"/>
+                    <RadioGroup
+                        android:orientation="horizontal"
+                        android:id="@+id/radioGroup_color_type"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+                        <RadioButton
+                            android:enabled="false"
+                            android:id="@+id/colorctype_1"
+                            android:layout_width="100dp"
+                            android:layout_height="wrap_content"
+                            android:text="From frame"/>
+                        <RadioButton
+                            android:enabled="false"
+                            android:id="@+id/colorctype_2"
+                            android:layout_width="100dp"
+                            android:layout_height="wrap_content"
+                            android:text="Replace"/>
+                        <RadioButton
+                            android:id="@+id/colorctype_3"
+                            android:layout_width="100dp"
+                            android:layout_height="wrap_content"
+                            android:checked="true"
+                            android:text="Rendering"/>
+                    </RadioGroup>
+                    <TextView
+                        android:textSize="12dp"
+                        android:textColor="#b0ffffff"
+                        android:id="@+id/tips1"
+                        android:padding="8dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Auto-detects screen color and applies it to video"/>
+                </LinearLayout>
+                <TextView
+                    android:textSize="12dp"
+                    android:textColor="#b0ffffff"
+                    android:id="@+id/textxy"
+                    android:padding="8dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Screen coordinates: x, y:x,y"/>
+                <Button
+                    android:textColor="#ff3a5558"
+                    android:id="@+id/selectxy"
+                    android:background="@drawable/btn_accent"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginBottom="12dp"
+                    android:text="Select screen coordinates"
+                    android:textAllCaps="false"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginEnd="12dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <FrameLayout
+        android:id="@+id/rootLayout"
+        android:background="#ff4a6366"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

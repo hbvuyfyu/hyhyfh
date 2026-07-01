@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_home_black_24dp"
+        android:id="@+id/navigation_home"
+        android:title="Home"/>
+    <item
+        android:icon="@drawable/ic_controller_black_24dp"
+        android:id="@+id/navigation_controller"
+        android:title="Camera"/>
+    <item
+        android:icon="@drawable/ic_instructions_24dp"
+        android:id="@+id/navigation_settings"
+        android:title="Instructions"/>
+    <item
+        android:icon="@drawable/ic_info_24dp"
+        android:id="@+id/navigation_info"
+        android:title="Info"/>
+</menu>
